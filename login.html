@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마스크팩 랜딩페이지</title>
+    <style>
+        /* 기본 스타일 리셋 */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        /* 랜딩페이지 컨테이너 */
+        .landing-container {
+            /* 버튼을 이미지 위에 띄우기 위해 relative 포지션 설정 */
+            position: relative;
+            width: 100%;
+            font-size: 0; /* 이미지 하단 공백 제거 */
+        }
+
+        /* 랜딩페이지 메인 이미지 */
+        .landing-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* CTA (구매하기) 버튼 */
+        #cta-button {
+            /* 이미지 위에 절대 위치로 배치 
+              (하단 '구매하기' 버튼 이미지와 겹치도록) 
+            */
+            position: absolute;
+            bottom: 30px; /* 이미지 하단에서의 거리 (픽셀) */
+            left: 50%;
+            transform: translateX(-50%); /* 정확한 중앙 정렬 */
+
+            /* 이미지 속 버튼과 유사한 디자인 */
+            background-color: #1a1a1a; /* 어두운 배경색 */
+            color: white;
+            padding: 30px 60px;
+            border: none;
+            border-radius: 60px; /* 둥근 모서리 */
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            
+            /* z-index를 주어 다른 요소보다 위에 오도록 보장 */
+            z-index: 10;
+        }
+
+        /* 버튼 호버 효과 (선택 사항) */
+        #cta-button:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="landing-container">
+        
+        <img src="Group4.png" alt="마스크팩 상세페이지">
+
+        <button id="cta-button"> 지금 바로 구매하기</button>
+
+    </div>
+
+    <script>
+        // 2. CTA 버튼 클릭 이벤트 처리 (JavaScript)
+        document.getElementById('cta-button').addEventListener('click', function() {
+            // 클릭 시 www.naver.com 으로 이동
+            window.location.href = 'https://docs.google.com/forms/d/e/1FAIpQLSc-YomlExI6O-yU7JRWG85Pr5F6EVeqDmX475RDpyIf_nnjsg/viewform?usp=header';
+        });
+    </script>
+
+</body>
+</html>
